@@ -1,0 +1,10 @@
+duckdb
+pandas
+requests
+matplotlib
+scikit-learn
+mlxtend
+plotly
+streamlit
+jupyter
+ipykernel
